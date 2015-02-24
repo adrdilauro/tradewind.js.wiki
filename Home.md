@@ -68,6 +68,7 @@ Callbacks are cross browser. Tradewind innerly calculates the overall timing, an
 
 ### 4 - How tradewind.js parses your instructions into CSS3 transitions
 
+The following <b>tradewind.js</b> call
 
 ```javascript
 tradeWind.run([
@@ -87,7 +88,7 @@ tradeWind.run([
   }
 ]);
 ```
-is parsed into
+gets parsed into
 
 ```css
 #ball {
@@ -109,6 +110,7 @@ is parsed into
   transition-delay: "0s";
   background-color: "red";
 }
+
 #cube {
   -webkit-transition-property: "background-color";
   -moz-transition-property: "background-color";
@@ -129,6 +131,10 @@ is parsed into
   background-color: "red";
 }
 ```
+
+As you can see, you save a lot of lines of code, and the overall animation is much more readable. 
+
+Moreover, all these styles are applied inline and completely removed after the animation is over. If you want to animate an object just once, why defining a permanent CSS style on it?
 
 ### 5 - Default values
 

@@ -56,6 +56,16 @@ In this basic call, you are passing an array containing only one instruction. Th
 
 ### 3 - Callbacks
 
+You can pass a callback as the second parametern of `run`. The callback will be executed when the last of the animatable properties has finished its transition.
+
+```javascript
+tradeWind.run(instructions); // no callback
+tradeWind.run(instructions, function () {
+  // here goes the callback
+});
+```
+Callbacks are cross browser. Tradewind innerly calculates the overall timing, and uses `setTimeout` to ensure that the callback is fired only once, in the exact end of the animations.
+
 ### 4 - How tradewind.js parses your instructions into CSS3 transitions
 
 ### 5 - Default values
@@ -73,3 +83,7 @@ In this basic call, you are passing an array containing only one instruction. Th
 [attenzione ad opacità, prestili]
 
 ### 8 - Compatibility with existing CSS3 transitions
+
+### 9 - Real life examples
+
+[metti links di esempi, pacchetti zip]

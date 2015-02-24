@@ -51,3 +51,25 @@ tradeWind.run([
   }
 ]);
 ```
+
+In this basic call, you are passing an array containing only one instruction. This instruction applies to the elements matched by the selector "#ball" (thus, only one because it's a HTML id); the property to be animated is only one, "background-color"; the final value is "red".
+
+### 3 - Callbacks
+
+### 4 - How tradewind.js parses your instructions into CSS3 transitions
+
+### 5 - Default values
+
+[posso anche non definire proprio animationDetails]
+
+### 6 - Prestyles
+
+[si usano per cose che vanno chiuse resettate e riaperte]
+[anche si usano per cose che devono apparire all'improvviso]
+
+### 7 - IE8 and IE9
+
+[esempio di doppia callback, doppia animazione, rischio]
+[attenzione ad opacità, prestili]
+
+### 8 - Compatibility with existing CSS3 transitions

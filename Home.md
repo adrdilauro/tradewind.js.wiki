@@ -228,7 +228,7 @@ $("#button").bind("click", function () {
           value: "block"
         },
         { // the following prestyles
-          // are necessary to reset the initial properties of the circle
+          // are necessary to set the initial properties of the circle
           property: "top",
           value: "-100px"
         },
@@ -288,10 +288,23 @@ $("#button").bind("click", function () {
   });
 });
 ```
+Of course, this animation is not perfect, because it changes only `width` and `height` without concurrently modifying `top` and `left`; but it's still a good example to learn from. Specificly, you should notice how I linked the second part of the animation to the first, using the <b>delays</b>.
+
+The first part of the animation, in which the circle appears from the top of the page, has this timing:
+```javascript
+duration: "2s"
+delay: "0s" // this is implicit, because it takes the default value
+```
+while all the animations in the second part (properties `width`, `height` and `opacity`) have the timing
+```javascript
+duration: "1s"
+delay: "2s"
+```
+This means that the second group of animations will start exactly when the first one finishes.
 
 ## 7 - IE8 and IE9
 
-[esempio di doppia callback, doppia animazione, rischio]
+[esempio di doppia callback, doppia animazione, rischio -- meglio usare un'animazione sola quando si può]
 [attenzione ad opacità, prestili]
 
 ## 8 - Compatibility with existing CSS3 transitions

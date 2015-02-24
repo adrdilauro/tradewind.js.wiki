@@ -1,10 +1,10 @@
-### 1 - Introduction
+## 1 - Introduction
 
 <b>Tradewind.js</b> provides only one command, `run`. To this command you should pass an array of instructions.
 
 Each `instruction` (element of the array of instructions) represent an animation.
 
-### 2 - How to write a single tradewind.js instruction
+## 2 - How to write a single tradewind.js instruction
 
 This is the most basic instruction:
 
@@ -54,7 +54,7 @@ tradeWind.run([
 
 In this basic call, you are passing an array containing only one instruction. This instruction applies to the elements matched by the selector "#ball" (thus, only one because it's a HTML id); the property to be animated is only one, "background-color"; the final value is "red".
 
-### 3 - Callbacks
+## 3 - Callbacks
 
 You can pass a callback as the second parametern of `run`. The callback will be executed when the last of the animatable properties has finished its transition.
 
@@ -66,7 +66,7 @@ tradeWind.run(instructions, function () {
 ```
 Callbacks are cross browser. Tradewind innerly calculates the overall timing, and uses `setTimeout` to ensure that the callback is fired only once, in the exact end of the animations.
 
-### 4 - How tradewind.js parses your instructions into CSS3 transitions
+## 4 - How tradewind.js parses your instructions into CSS3 transitions
 
 The following <b>tradewind.js</b> call
 
@@ -136,22 +136,22 @@ As you can see, you save a lot of lines of code, and the overall animation is mu
 
 Moreover, all these styles are applied inline and completely removed after the animation is over. If you want to animate an object just once, why defining a permanent CSS style on it?
 
-### 5 - Default values
+## 5 - Default values
 
 [posso anche non definire proprio animationDetails]
 
-### 6 - Prestyles
+## 6 - Prestyles
 
 [si usano per cose che vanno chiuse resettate e riaperte]
 [anche si usano per cose che devono apparire all'improvviso]
 
-### 7 - IE8 and IE9
+## 7 - IE8 and IE9
 
 [esempio di doppia callback, doppia animazione, rischio]
 [attenzione ad opacità, prestili]
 
-### 8 - Compatibility with existing CSS3 transitions
+## 8 - Compatibility with existing CSS3 transitions
 
-### 9 - Real life examples
+## 9 - Real life examples
 
 [metti links di esempi, pacchetti zip]

@@ -227,7 +227,8 @@ $("#button").bind("click", function () {
           property: "display",
           value: "block"
         },
-        { // the following prestyles are necessary to reset the initial properties of the circle
+        { // the following prestyles
+          // are necessary to reset the initial properties of the circle
           property: "top",
           value: "-100px"
         },

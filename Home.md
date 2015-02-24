@@ -138,7 +138,41 @@ Moreover, all these styles are applied inline and completely removed after the a
 
 ## 5 - Default values
 
-[posso anche non definire proprio animationDetails]
+The three fields of `animationDetails` are not compulsory. When not specified, each of those field will be compiled into its default value:
+```javascript
+{
+  duration: "0s",
+  delay: "0s",
+  easing: "ease"
+}
+```
+
+If you want you can use the three default values together, by just not defining `animationDetails`.
+
+For example, the following are all valid declarations of animations:
+```javascript
+{
+  property: "width",
+  animationDetails: {
+    delay: "1.4s"
+  }
+  final: "30px"
+};
+
+{
+  property: "width",
+  animationDetails: {
+    duration: "1s",
+    easing: "linear"
+  }
+  final: "30px"
+};
+
+{
+  property: "width",
+  final: "30px"
+};
+```
 
 ## 6 - Prestyles
 

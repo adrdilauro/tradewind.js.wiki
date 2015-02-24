@@ -68,6 +68,68 @@ Callbacks are cross browser. Tradewind innerly calculates the overall timing, an
 
 ### 4 - How tradewind.js parses your instructions into CSS3 transitions
 
+
+```javascript
+tradeWind.run([
+  {
+    elements: "#ball, #cube",
+    animations: [
+      {
+        property: "background-color",
+        animationDetails: {
+          duration: "1s",
+          delay: "0s",
+          easing: "linear"
+        },
+        final: "red"
+      }
+    ]
+  }
+]);
+```
+is parsed into
+
+```css
+#ball {
+  -webkit-transition-property: "background-color";
+  -moz-transition-property: "background-color";
+  -o-transition-property: "background-color"; 
+  transition-property: "background-color";
+  -webkit-transition-duration: "1s";
+  -moz-transition-duration: "1s";
+  -o-transition-duration: "1s";
+  transition-duration: "1s";
+  -webkit-transition-timing-function: "linear";
+  -moz-transition-timing-function: "linear";
+  -o-transition-timing-function: "linear";
+  transition-timing-function: "linear";
+  -webkit-transition-delay: "0s";
+  -moz-transition-delay: "0s";
+  -o-transition-delay: "0s";
+  transition-delay: "0s";
+  background-color: "red";
+}
+#cube {
+  -webkit-transition-property: "background-color";
+  -moz-transition-property: "background-color";
+  -o-transition-property: "background-color"; 
+  transition-property: "background-color";
+  -webkit-transition-duration: "1s";
+  -moz-transition-duration: "1s";
+  -o-transition-duration: "1s";
+  transition-duration: "1s";
+  -webkit-transition-timing-function: "linear";
+  -moz-transition-timing-function: "linear";
+  -o-transition-timing-function: "linear";
+  transition-timing-function: "linear";
+  -webkit-transition-delay: "0s";
+  -moz-transition-delay: "0s";
+  -o-transition-delay: "0s";
+  transition-delay: "0s";
+  background-color: "red";
+}
+```
+
 ### 5 - Default values
 
 [posso anche non definire proprio animationDetails]

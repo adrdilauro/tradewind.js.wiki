@@ -157,7 +157,7 @@ For example, the following are all valid declarations of animations:
     delay: "1.4s"
   }
   final: "30px"
-};
+}
 
 {
   property: "width",
@@ -166,12 +166,12 @@ For example, the following are all valid declarations of animations:
     easing: "linear"
   }
   final: "30px"
-};
+}
 
 {
   property: "width",
   final: "30px"
-};
+}
 ```
 
 ## 6 - Prestyles

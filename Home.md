@@ -176,8 +176,117 @@ For example, the following are all valid declarations of animations:
 
 ## 6 - Prestyles
 
-[si usano per cose che vanno chiuse resettate e riaperte]
-[anche si usano per cose che devono apparire all'improvviso]
+Prestyles are an advanced feature of <b>tradewind.js</b>. In an instruction, you insert an array of prestyles if you want the animated object to have a chosen CSS style <b>before</b> the animation starts.
+
+To insert an array of prestyles inside an instruction, you have to add it to the field called `preStyling`.
+
+```javascript
+{
+  elements: "#ball",
+  animations: [
+    ...
+  ],
+  preStyling: [
+    // prestyles go here!
+  ]
+}
+```
+
+An example of prestyles:
+
+```javascript
+preStyling: [
+  {
+    property: "display",
+    value: "block"
+  },
+  {
+    property: "left",
+    value: "100%"
+  }
+]
+```
+
+In this example, <b>before</b> the beginning of the animation, <b>tradewind.js</b> applies "display:block; left:100%" to all the element matched by the selector in this instruction.
+
+#### Why prestyles are useful?
+
+1. To define recurrent animations in single page applications: for instance, if you want to let the user open a popup containing animated objects, then close it and open it again without reloading the page, prestyles will ensure you that the animation's initial conditions are always respected, no matter what your javascript did when the user closed the popup.
+2. To animate objects that are not currently visible in the page: the best way to achieve this is defining a complete set of prestyles including "display:block". If you don't do this you'll have a complicated life (and don't ever think about just setting `opacity:0`, which has a high disruptive risk in complex pages).
+
+Let's write an example that uses prestyling. In your web page, when the user clicks on a button, a colored circle will come down from the top of the page, then inflate and get progressively transparent until disappearing. You want this to happen in the same way <b>every time the user clicks on the button</b>.
+
+I use the jQuery syntax to implement this example, but of course you can use whatever library you have in your project.
+```javascript
+$("#button").bind("click", function () {
+  tradeWind.run([
+    {
+      elements: "#circle",
+      preStyling: [
+        { // this is to make it appear
+          property: "display",
+          value: "block"
+        },
+        { // the following prestyles are necessary to reset the initial properties of the circle
+          property: "top",
+          value: "-100px"
+        },
+        {
+          property: "width",
+          value: "80px"
+        },
+        {
+          property: "height",
+          value: "80px"
+        },
+        {
+          property: "opacity",
+          value: "1"
+        }
+      ],
+      animations: [
+        {
+          property: "top",
+          animationDetails: {
+            duration: "2s",
+            easing: "linear"
+          },
+          final: "200px"
+        },
+        {
+          property: "width",
+          animationDetails: {
+            duration: "1s",
+            delay: "2s"
+          },
+          final: "100%"
+        },
+        {
+          property: "height",
+          animationDetails: {
+            duration: "1s",
+            delay: "2s"
+          },
+          final: "100%"
+        },
+        {
+          property: "opacity",
+          animationDetails: {
+            duration: "1s",
+            delay: "2s"
+          },
+          final: "0"
+        }
+      ]
+    } 
+  ], function () {
+    $("#circle").hide();
+    // I reset display:none in the callback,
+    // so I don't risk that this div will enter in conflict
+    // with the rest of the page
+  });
+});
+```
 
 ## 7 - IE8 and IE9
 

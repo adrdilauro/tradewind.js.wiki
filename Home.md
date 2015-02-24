@@ -18,8 +18,36 @@ This is the most basic instruction:
         duration: "1s",
         delay: "0.5s",
         easing: "linear"
-      }
+      },
+      final: "[final value of the animation]"
     }
   ]
 }
+```
+
+- In <b>elements</b> you need to put a simple DOM selector, like the ones used in jQuery. If for instance you want to apply the same animation to all the elements with class "red", you should set `elements: ".red"`.
+- In <b>animations</b> you need to write an array of properties. Each element of this array must specify:
+  - <b>property</b>, the property that you want to animate using CSS3 transitions, let's say "width": you'll write `property: "width"`
+  - <b>animationDetails</b> duration, delay, easing (see the CSS3 specifications for these; in the CSS3 syntax `easing` corresponds to `timing-function`)
+  - <b>final</b> the final value that you want the property to assume
+
+Let's make an example: I want the div with selector `#ball` to change smoothly color to red, with a duration of 1 second. The call to <b>tradewind.js</b> will be:
+
+```javascript
+tradeWind.run([
+  {
+    elements: "#ball",
+    animations: [
+      {
+        property: "background-color",
+        animationDetails: {
+          duration: "1s",
+          delay: "0s",
+          easing: "linear"
+        },
+        final: "red"
+      }
+    ]
+  }
+]);
 ```

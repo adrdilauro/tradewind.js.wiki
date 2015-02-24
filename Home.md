@@ -150,7 +150,7 @@ Moreover, all these styles are applied inline and completely removed after the a
 [esempio di doppia callback, doppia animazione, rischio]
 [attenzione ad opacità, prestili]
 
-## 8 - Compatibility with existing CSS3 transitions, and mixed animations
+## 8 - Compatibility with existing CSS3 transitions
 
 ## 9 - Real life examples
 

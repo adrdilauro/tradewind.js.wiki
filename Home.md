@@ -151,7 +151,7 @@ If you want you can use the three default values together, by just not defining 
 
 For example, the following are all valid declarations of animations:
 
-Example 1:
+##### Example 1:
 
 ```javascript
 {
@@ -165,7 +165,7 @@ Example 1:
 
 is parsed into `duration: "0s"`, `delay: "1.4s"`, `timingFunction: "ease"`.
 
-Example 2:
+##### Example 2:
 
 ```javascript
 {
@@ -180,7 +180,7 @@ Example 2:
 
 is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
 
-Example 3:
+##### Example 3:
 
 ```javascript
 {

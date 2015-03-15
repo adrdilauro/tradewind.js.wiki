@@ -349,6 +349,6 @@ A very nice example of the potential of CSS3 transitions is the following small 
 
 https://github.com/adrdilauro/CSS3-animation-demo
 
-Unfortunately, I didn't have time yet to convert the example in <b>tradewind.js</b> instructions; additionally, it works only on Firefox (because it's a demo). Soon I will convert it using <b>tradewind.js</b> and it will be crossbrowser.
+Unfortunately, I didn't have time yet to convert the example into <b>tradewind.js</b> instructions; additionally, it works only on Firefox (because it's a demo). Soon I will convert it using <b>tradewind.js</b> and it will be crossbrowser.
 
 Still, if you open that project using Firefox, you can get an idea of how powerful CSS3 is! While you see that animation, try to imagine how painful and slow and not smooth it would have been doing that using jQueryUI!

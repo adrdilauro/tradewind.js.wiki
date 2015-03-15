@@ -158,7 +158,11 @@ For example, the following are all valid declarations of animations:
   }
   final: "30px"
 }
+```
 
+This is parsed into `duration: "0s"`, `delay: "1.4s"`, `timingFunction: "ease"`.
+
+```javascript
 {
   property: "width",
   animationDetails: {
@@ -167,12 +171,18 @@ For example, the following are all valid declarations of animations:
   }
   final: "30px"
 }
+```
 
+This is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
+
+```javascript
 {
   property: "width",
   final: "30px"
 }
 ```
+
+This is parsed into `duration: "0s"`, `delay: "0s"`, `timingFunction: "ease"`.
 
 ## 6 - Prestyles
 

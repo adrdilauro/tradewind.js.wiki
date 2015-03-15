@@ -343,6 +343,13 @@ If you have to support IE8, remember to avoid `opacity`!
 
 ## 8 - Compatibility with existing CSS3 transitions
 
+<b>tradewind.js</b> uses always inline styles. So, if you have objects that already have CSS3 transition properties on them:
+
+1. those properties will be overwritten for the whole duration of <b>tradewind.js</b> execution
+2. when <b>tradewind.js</b> has finished working, the whole set of inline CSS3 transition is removed, so if you chance style of your object again, it will use again the transitions originally attached to it.
+
+##### What does this mean? That with tradewind.js you don't have to worry about what your HTML object do: you animate them safely, and when the animation is over they come back automatically to their original status.
+
 ## 9 - Real life examples
 
 A very nice example of the potential of CSS3 transitions is the following small demo:

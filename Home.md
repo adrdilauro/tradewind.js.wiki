@@ -150,6 +150,9 @@ The three fields of `animationDetails` are not compulsory. When not specified, e
 If you want you can use the three default values together, by just not defining `animationDetails`.
 
 For example, the following are all valid declarations of animations:
+
+Example 1:
+
 ```javascript
 {
   property: "width",
@@ -160,7 +163,9 @@ For example, the following are all valid declarations of animations:
 }
 ```
 
-This is parsed into `duration: "0s"`, `delay: "1.4s"`, `timingFunction: "ease"`.
+is parsed into `duration: "0s"`, `delay: "1.4s"`, `timingFunction: "ease"`.
+
+Example 2:
 
 ```javascript
 {
@@ -173,7 +178,9 @@ This is parsed into `duration: "0s"`, `delay: "1.4s"`, `timingFunction: "ease"`.
 }
 ```
 
-This is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
+is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
+
+Example 3:
 
 ```javascript
 {
@@ -182,7 +189,7 @@ This is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
 }
 ```
 
-This is parsed into `duration: "0s"`, `delay: "0s"`, `timingFunction: "ease"`.
+is parsed into `duration: "0s"`, `delay: "0s"`, `timingFunction: "ease"`.
 
 ## 6 - Prestyles
 

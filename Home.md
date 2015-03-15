@@ -319,6 +319,8 @@ delay: "2s"
 ```
 This means that the second group of animations will start exactly when the first one finishes.
 
+##### If you want to have consequent animations, the conjunction of delays described above is the best way to implement them, rather than putting them inside a callback (unless the animations represent logically separated things).
+
 ## 7 - IE8 and IE9
 
 [esempio di doppia callback, doppia animazione, rischio -- meglio usare un'animazione sola quando si può]

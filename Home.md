@@ -345,4 +345,10 @@ If you have to support IE8, remember to avoid `opacity`!
 
 ## 9 - Real life examples
 
-[metti links di esempi, pacchetti zip]
+A very nice example of the potential of CSS3 transitions is the following small demo:
+
+https://github.com/adrdilauro/CSS3-animation-demo
+
+Unfortunately, I still didn't have time to convert the example in <b>tradewind.js</b> instructions; additionally, it works only on Firefox (because it's a demo). Soon I will convert it using <b>tradewind.js</b> and it will be crossbrowser.
+
+Still, if you open that project using Firefox, you can get an idea of how powerful CSS3 is! While you see that animation, try to imagine how painful and slow and not smooth it would have been doing that using jQueryUI!

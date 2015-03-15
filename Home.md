@@ -224,7 +224,7 @@ preStyling: [
 ]
 ```
 
-In this example, <b>before</b> the beginning of the animation, <b>tradewind.js</b> applies "display:block; left:100%" to all the element matched by the selector in this instruction.
+In this example, <b>before</b> the beginning of the animation, <b>tradewind.js</b> applies `display:block; left:100%` to all the element matched by the selector in this instruction.
 
 #### Why prestyles are useful?
 

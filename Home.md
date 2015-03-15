@@ -228,8 +228,8 @@ In this example, <b>before</b> the beginning of the animation, <b>tradewind.js</
 
 #### Why prestyles are useful?
 
-1. To define recurrent animations in single page applications: for instance, if you want to let the user open a popup containing animated objects, then close it and open it again without reloading the page, prestyles will ensure you that the animation's initial conditions are always respected, no matter what your javascript did when the user closed the popup.
-2. To animate objects that are not currently visible in the page: the best way to achieve this is defining a complete set of prestyles including "display:block". If you don't do this you'll have a complicated life (and don't ever think about just setting `opacity:0`, which has a high disruptive risk in complex pages).
+1. <b>To define recurrent animations in single page applications:</b> for instance, if you want to let the user open a popup containing animated objects, then close it and open it again without reloading the page, prestyles will ensure you that the animation's initial conditions are always respected, no matter what your javascript did when the user closed the popup.
+2. <b>To animate objects that are not currently visible in the page:</b> the best way to achieve this is defining a complete set of prestyles including "display:block". If you don't do this you'll have a complicated life (and don't ever think about just setting `opacity:0`, which has a high disruptive risk in complex pages).
 
 Let's write an example that uses prestyling. In your web page, when the user clicks on a button, a colored circle will come down from the top of the page, then inflate and get progressively transparent until disappearing. You want this to happen in the same way <b>every time the user clicks on the button</b>.
 

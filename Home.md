@@ -323,8 +323,23 @@ This means that the second group of animations will start exactly when the first
 
 ## 7 - IE8 and IE9
 
-[esempio di doppia callback, doppia animazione, rischio -- meglio usare un'animazione sola quando si può]
-[attenzione ad opacità, prestili]
+IE8 and IE9 don't support CSS3 transitions, on which <b>tradewind.js</b> is based: hence, the animations won't work. But, and this is the most useful thing of CSS3, even if an animation is not supported, the overall effect will be totally acceptable, because it's equivalent to a simple change of style.
+
+##### Thus, you can safely use <b>tradewind.js</b> even supporting IE8 and IE9! If you do it, users with modern browsers will enjoy your animations, and users with IE8 and IE9 will see a simple change of style without errors being raised nor bad visual effects.
+
+#### Callbacks in IE8 and IE9
+
+The only thing that is not automatically supported in IE8 and IE9 are <b>tradewind.js</b> callbacks, because they are fired after the calculated timing of your animations, and if the animations don't occur the user will still have to wait such a timing before the callback is fired.
+
+Fortunately, in <b>tradewind.js</b> there is a mechanism that checks if you are using old browsers, in which case the callback is fired immediately without waiting for an animation that doesn't occur.
+
+##### To use the IE8 / IE9 compatibility checker, just include Modernizr.js in your project: tradewind.js will automatically detect it, and if the value of the property "csstransitions" is "false", it will fire callbacks immediately.
+
+Very, very simple! You don't even have to download the full version of Modernizr, the only important thing is that it has the property `csstransitions`.
+
+#### A final remark about IE8
+
+If you have to support IE8, remember to avoid `opacity`!
 
 ## 8 - Compatibility with existing CSS3 transitions
 

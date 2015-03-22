@@ -60,6 +60,7 @@ You can pass a callback as the second parametern of `run`. The callback will be 
 
 ```javascript
 tradeWind.run(instructions); // no callback
+
 tradeWind.run(instructions, function () {
   // here goes the callback
 });

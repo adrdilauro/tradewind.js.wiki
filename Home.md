@@ -353,6 +353,6 @@ If you have to support IE8, remember to avoid `opacity`!
 
 ## 9 - Real life examples
 
-A very nice example of the potential of CSS3 transitions is the following small demo:
+A very nice example of the potential of <b>tradewind.js</b> is the following small demo:
 
 http://adrdilauro.github.io

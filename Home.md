@@ -54,7 +54,7 @@ tradeWind.run([
 
 In this basic call, you are passing an array containing only one instruction. This instruction applies to the elements matched by the selector "#ball" (thus, only one because it's a HTML id); the property to be animated is only one, "background-color"; the final value is "red".
 
-## 3 - Callbacks
+## 4 - Callbacks
 
 You can pass a callback as the second parametern of `run`. The callback will be executed when the last of the animatable properties has finished its transition.
 
@@ -67,7 +67,7 @@ tradeWind.run(instructions, function () {
 ```
 Callbacks are cross browser. Tradewind innerly calculates the overall timing, and uses `setTimeout` to ensure that the callback is fired only once, in the exact end of the animations.
 
-## 4 - How tradewind.js parses your instructions into CSS3 transitions
+## 5 - How tradewind.js parses your instructions into CSS3 transitions
 
 The following <b>tradewind.js</b> call
 
@@ -137,7 +137,7 @@ As you can see, you save a lot of lines of code, and the overall animation is mu
 
 Moreover, all these styles are applied inline and completely removed after the animation is over. If you want to animate an object just once, why defining a permanent CSS style on it?
 
-## 5 - Default values
+## 6 - Default values
 
 The three fields of `animationDetails` are not compulsory. When not specified, each of those field will be compiled into its default value:
 ```javascript
@@ -192,7 +192,7 @@ is parsed into `duration: "1s"`, `delay: "0s"`, `timingFunction: "linear"`.
 
 is parsed into `duration: "0s"`, `delay: "0s"`, `timingFunction: "ease"`.
 
-## 6 - Prestyles
+## 7 - Prestyles
 
 Prestyles are an advanced feature of <b>tradewind.js</b>. In an instruction, you insert an array of prestyles if you want the animated object to have a chosen CSS style <b>before</b> the animation starts.
 
@@ -322,7 +322,7 @@ This means that the second group of animations will start exactly when the first
 
 ##### If you want to have consequent animations, the conjunction of delays described above is the best way to implement them, rather than putting them inside a callback (unless the animations represent logically separated things).
 
-## 7 - IE8 and IE9
+## 8 - IE8 and IE9
 
 IE8 and IE9 don't support CSS3 transitions, on which <b>tradewind.js</b> is based: hence, the animations won't work. But, and this is the most useful thing of CSS3, even if an animation is not supported, the overall effect will be totally acceptable, because it's equivalent to a simple change of style.
 
@@ -342,7 +342,7 @@ Very, very simple! You don't even have to download the full version of Modernizr
 
 If you have to support IE8, remember to avoid `opacity`!
 
-## 8 - Compatibility with existing CSS3 transitions
+## 9 - Compatibility with existing CSS3 transitions
 
 <b>tradewind.js</b> uses always inline styles. So, if you have objects that already have CSS3 transition properties on them:
 
@@ -351,7 +351,7 @@ If you have to support IE8, remember to avoid `opacity`!
 
 ##### What does this mean? That with tradewind.js you don't have to worry about what your HTML objects do: you animate them safely, and when the animation is over they come back automatically to their original status.
 
-## 9 - Real life examples
+## 10 - Real life examples
 
 A very nice example of the potential of <b>tradewind.js</b> is the following small demo:
 

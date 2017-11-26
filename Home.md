@@ -91,6 +91,7 @@ tradeWind.run([
     ]
   }
 ]);
+```
 
 ## 4 - Callbacks
 

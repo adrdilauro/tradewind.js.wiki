@@ -79,6 +79,19 @@ tradeWind.run([
 ]);
 ```
 
+**Be careful about spaces when using the short form:** `tradeWind` splits the short form using spaces, so if you have to specify an `rgb` value you have to be careful removing spaces:
+
+```javascript
+tradeWind.run([
+  {
+    elements: "#ball",
+    animations: [
+      "background-color rgb(0, 0, 0) 1s 0s linear" // Doesn't work
+      "background-color rgb(0,0,0) 1s 0s linear" // Works
+    ]
+  }
+]);
+
 ## 4 - Callbacks
 
 You can pass a callback as the second parametern of `run`. The callback will be executed when the last of the animatable properties has finished its transition.
@@ -238,6 +251,7 @@ To insert an array of prestyles inside an instruction, you have to add it to the
 An example of prestyles:
 
 ```javascript
+// Extended form
 preStyling: [
   {
     property: "display",
@@ -247,6 +261,12 @@ preStyling: [
     property: "left",
     value: "100%"
   }
+]
+
+// Short form
+preStyling: [
+  "display: block",
+  "left: 100%",
 ]
 ```
 

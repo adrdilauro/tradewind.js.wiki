@@ -10,7 +10,7 @@ This is the most basic instruction:
 
 ```javascript
 {
-  elements: "[DOM selector of elements]",
+  elements: /* [DOM string selector of elements] | jQuery collection */,
   animations: [
     {
       property: "property1",
@@ -25,7 +25,9 @@ This is the most basic instruction:
 }
 ```
 
-- In <b>elements</b> you need to put a simple DOM selector, like the ones used in jQuery. If for instance you want to apply the same animation to all the elements with class "red", you should set `elements: ".red"`.
+- In <b>elements</b> you need to put one of the following:
+  - A simple DOM selector, like the ones used in jQuery. If for instance you want to apply the same animation to all the elements with class "red", you should set `elements: ".red"`.
+  - A jQuery collection, if you want to run the animation specifically on those elements
 - In <b>animations</b> you need to write an array of properties. Each element of this array must specify:
   - <b>property</b>: the property that you want to animate using CSS3 transitions, let's say "width": you'll write `property: "width"`
   - <b>animationDetails</b>: duration, delay, easing (see the CSS3 specifications for these; in the CSS3 syntax `easing` corresponds to `timing-function`)
@@ -53,6 +55,29 @@ tradeWind.run([
 ```
 
 In this basic call, you are passing an array containing only one instruction. This instruction applies to the elements matched by the selector "#ball" (thus, only one because it's a HTML id); the property to be animated is only one, "background-color"; the final value is "red".
+
+## 3 - Short form of animations
+
+You can specify an animation with a string shortcut of the following type:
+
+```javascript
+"property final duration [delay] [easing]"
+```
+
+If you don't specify `delay` and `easing`, they will be set with the default values of `0s` and `ease`.
+
+Conversion of the previous example using the short form for animations
+
+```
+tradeWind.run([
+  {
+    elements: "#ball",
+    animations: [
+      "background-color red 1s 0s linear"
+    ]
+  }
+]);
+```
 
 ## 4 - Callbacks
 
